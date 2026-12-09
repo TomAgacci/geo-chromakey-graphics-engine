@@ -24,7 +24,42 @@ SPDX identifier: CC-BY-NC-ND-4.0
 
 For the complete legal code, see:
 https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+# Geo-chromakey Graphics Engine
 
+A blank, dependency-free starter repository for building software-rendered 3D projects in the browser.
+
+This package separates the reusable engine from examples. Start in `src/` for engine work or copy `examples/park/` when creating a scene.
+
+## Included engine modules
+
+- `core/Engine.js` - frame loop and engine coordination
+- `core/Camera.js` - camera state and projection settings
+- `render/Renderer.js` - software render pipeline
+- `render/Rasterizer.js` - CPU triangle rasterization
+- `render/ZBuffer.js` - reusable depth buffer
+- `render/Clipper.js` - near-plane polygon clipping
+- `math/Transform.js` and `Vec3.js` - transform/vector helpers
+- `scene/Scene.js`, `Mesh.js`, `Primitives.js` - scene graph building blocks
+- `input/Input.js` - keyboard, pointer lock, and mouse deltas
+- `audio/AudioEngine.js` - minimal Web Audio entry point
+
+## Start building
+
+Run a local server from the repository root:
+
+```bash
+python3 -m http.server 8080
+```
+
+Open `http://localhost:8080/` for the blank engine shell or `http://localhost:8080/examples/park/` for the starter park scene.
+
+## License
+
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International. See `LICENSE`.
+
+
+
+OLD
 
 # Geo-chromakey Graphics Engine
 
@@ -117,7 +152,3 @@ Geo-chromakey treats geometry as the stable description of the scene and rasteri
 ## Browser notes
 
 A modern Chromium, Firefox, or Safari-derived browser with Canvas 2D, Pointer Lock, and Web Audio support is recommended. Audio generally requires a user interaction before playback, which is why the demo begins behind a click-to-start screen.
-
-## License
-
-Released under the MIT License. See `LICENSE`.
